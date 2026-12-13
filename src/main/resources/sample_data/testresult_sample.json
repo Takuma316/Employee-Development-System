@@ -1,0 +1,42 @@
+[
+  {
+    "employee_id": "E001",
+    "test_score": 100
+  },
+  {
+    "employee_id": "E002",
+    "test_score": 80
+  },
+  {
+    "employee_id": "E003",
+    "test_score": 60
+  },
+  {
+    "employee_id": "E004",
+    "test_score": 80
+  },
+  {
+    "employee_id": "E005",
+    "test_score": 100
+  },
+  {
+    "employee_id": "E006",
+    "test_score": 40
+  },
+  {
+    "employee_id": "E007",
+    "test_score": 100
+  },
+  {
+    "employee_id": "E008",
+    "test_score": 80
+  },
+  {
+    "employee_id": "E009",
+    "test_score": 40
+  },
+  {
+    "employee_id": "E010",
+    "test_score": 80
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "employee_id": "E001",
+    "department": "営業部",
+    "position": "主任",
+    "self_evaluation": 9,
+    "self_evaluation_reason": "研修内容を十分に理解でき、実際の営業業務でも活用できそうだと感じたため。",
+    "interests": "情報セキュリティ、顧客情報の管理"
+  },
+  {
+    "employee_id": "E002",
+    "department": "人事部",
+    "position": "一般社員",
+    "self_evaluation": 7,
+    "self_evaluation_reason": "基本的な内容は理解できたが、一部の専門用語が難しかったため。",
+    "interests": "コンプライアンス、ハラスメント対策"
+  },
+  {
+    "employee_id": "E003",
+    "department": "開発部",
+    "position": "課長",
+    "self_evaluation": 8,
+    "self_evaluation_reason": "既に知っている内容も多かったが、最新の事例を学べて理解が深まったため。",
+    "interests": "AI活用、業務効率化"
+  },
+  {
+    "employee_id": "E004",
+    "department": "経理部",
+    "position": "一般社員",
+    "self_evaluation": 6,
+    "self_evaluation_reason": "内容は理解できたものの、実際の業務にどう活用するかイメージしにくい部分があったため。",
+    "interests": "会計システム、経理業務の自動化"
+  },
+  {
+    "employee_id": "E005",
+    "department": "開発部",
+    "position": "主任",
+    "self_evaluation": 10,
+    "self_evaluation_reason": "演習を通じて理解が深まり、ほぼすべての内容を自分の言葉で説明できるため。",
+    "interests": "AI開発、プログラミング、セキュリティ"
+  },
+  {
+    "employee_id": "E006",
+    "department": "総務部",
+    "position": "一般社員",
+    "self_evaluation": 5,
+    "self_evaluation_reason": "基本的な内容は理解できたが、説明の進行が速く、十分に復習できなかったため。",
+    "interests": "社内業務改善、文書管理"
+  },
+  {
+    "employee_id": "E007",
+    "department": "営業部",
+    "position": "部長",
+    "self_evaluation": 8,
+    "self_evaluation_reason": "部下への指導にも活用できる内容であり、実務に直結する知識を得られたため。",
+    "interests": "マネジメント、組織運営、人材育成"
+  },
+  {
+    "employee_id": "E008",
+    "department": "人事部",
+    "position": "主任",
+    "self_evaluation": 7,
+    "self_evaluation_reason": "全体的な内容は理解できたが、一部の事例についてさらに詳しく知りたいと感じたため。",
+    "interests": "採用活動、人材育成、労務管理"
+  },
+  {
+    "employee_id": "E009",
+    "department": "開発部",
+    "position": "一般社員",
+    "self_evaluation": 4,
+    "self_evaluation_reason": "専門用語が多く、内容を十分に理解できなかった。もう一度基礎から学びたい。",
+    "interests": "プログラミング、IT基礎知識"
+  },
+  {
+    "employee_id": "E010",
+    "department": "経理部",
+    "position": "課長",
+    "self_evaluation": 9,
+    "self_evaluation_reason": "研修内容が整理されており、実際の業務に置き換えて理解することができたため。",
+    "interests": "データ分析、業務効率化、DX"
+  }
+]
